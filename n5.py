@@ -1,0 +1,6 @@
+n = (str(input("escreva o teu nome")))
+i = (str(input("escreva a tua idade")))
+h = (str(input("escreva a sua altura")))
+print("seu nome é" + n)
+print("sua idade é" + i)
+print("sua altura é de"+ h)
